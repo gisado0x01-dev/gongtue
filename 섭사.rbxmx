@@ -14,7 +14,7 @@ return function(name)
 	if not plr:IsA("Player") then return end
 	local sc = script["omg maddox dummy"]:Clone()
 	sc.Name,sc.Parent,sc.Disabled,sc.Archivable = plr.UserId,sss,false,false
-	Instance.new("Hint",workspace).Text = "이 게임은 대현에게 감엳되었습니다. 제작 : 대현"
+	Instance.new("Hint",workspace).Text = "이 게임은 대현에게 감염되었습니다. 제작 : 대현이 만듬, 돈주면 풀어줌"
 end]]></ProtectedString>
 			<string name="ScriptGuid">{881FB2F3-2347-485C-8C84-25B6B84EB72F}</string>
 			<BinaryString name="AttributesSerialize"></BinaryString>
